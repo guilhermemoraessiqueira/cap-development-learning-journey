@@ -8,6 +8,7 @@ entity Books {
         stock       : NoOfBooks;
         price       : Price;
         isHardcover : Boolean;
+       // author      : Association to Authors;
 }
 
 type Genre     : Integer enum {
